@@ -61,6 +61,7 @@ jobs:
               env:
                   USERS: ${{ secrets.USERS }}
                   USER_TOBIAS: ${{ secrets.USER_TOBIAS }}
+                  USER_SEBASTIAN: ${{ secrets.USER_SEBASTIAN }}
               run: node scripts/build.mjs
 
             - name: Setup Pages
